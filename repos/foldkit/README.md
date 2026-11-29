@@ -142,3 +142,4 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to work on Foldkit and [AGENTS.md](./AG
 ## License
 
 MIT
+<!-- throwaway hand edit to prove the vendored guard; closed unmerged -->
