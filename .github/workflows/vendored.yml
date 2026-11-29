@@ -5,6 +5,7 @@ name: vendored
 # repos/foldkit differs from main's, unless a squashed subtree commit in the PR
 # names an upstream foldkit/foldkit commit with exactly that tree. No checkout,
 # since it only reads the API.
+# .github/vendored-test.sh checks it against a stubbed gh; run it after a change.
 on:
   pull_request:
     paths:
