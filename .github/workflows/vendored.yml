@@ -1,0 +1,39 @@
+name: vendored
+
+# repos/foldkit is a vendored copy of foldkit/foldkit, changed only by
+# `git subtree pull --squash`, never by hand or by a bot. This fails a PR whose
+# repos/foldkit differs from main's, unless a squashed subtree commit in the PR
+# names an upstream foldkit/foldkit commit with exactly that tree. No checkout,
+# since it only reads the API.
+# .github/vendored-test.sh checks it against a stubbed gh; run it after a change.
+on:
+  pull_request:
+    paths:
+      - repos/foldkit/**
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  foldkit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Check that repos/foldkit is unchanged or an upstream Foldkit commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          tree() { gh api "repos/$REPO/git/trees/$1:repos/foldkit" --jq .sha 2>/dev/null; }
+          head_tree=$(tree "$HEAD")
+          [ -n "$head_tree" ] || { echo "::error::Could not read repos/foldkit at $HEAD"; exit 1; }
+          if [ "$head_tree" = "$(tree "$BASE")" ]; then echo "repos/foldkit is unchanged"; exit 0; fi
+          for s in $(gh api "repos/$REPO/pulls/$PR/commits" --paginate --jq '.[].commit.message | select(contains("git-subtree-dir: repos/foldkit")) | capture("git-subtree-split: (?<s>[0-9a-f]{40})").s'); do
+            if [ "$(gh api "repos/foldkit/foldkit/git/commits/$s" --jq .tree.sha 2>/dev/null)" = "$head_tree" ]; then echo "repos/foldkit is foldkit $s"; exit 0; fi
+          done
+          echo "::error::This PR changes repos/foldkit, a vendored copy of foldkit/foldkit. Change it only with: git subtree pull --prefix=repos/foldkit https://github.com/foldkit/foldkit.git foldkit@<version> --squash"
+          exit 1
