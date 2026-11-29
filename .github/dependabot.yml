@@ -8,10 +8,12 @@ updates:
   # This entry exists to stop Dependabot opening any PR against it, security
   # updates included: `ignore` applies to security updates, `exclude-paths`
   # does not. open-pull-requests-limit: 0 turns off version updates here.
+  # /repos/foldkit is listed beside the glob because the docs don't say `**`
+  # matches its base.
   - package-ecosystem: npm
     directories:
       - /repos/foldkit
-      - /repos/foldkit/repos/effect
+      - /repos/foldkit/**
     schedule:
       interval: weekly
     open-pull-requests-limit: 0
