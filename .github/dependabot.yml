@@ -8,10 +8,14 @@ updates:
   # This entry exists to stop Dependabot opening any PR against it, security
   # updates included: `ignore` applies to security updates, `exclude-paths`
   # does not. open-pull-requests-limit: 0 turns off version updates here.
+  # List each directory Dependabot has run a security job in, and add one when a
+  # job appears in a new one. Don't use a `/repos/foldkit/**` glob: with it,
+  # jobs under repos/effect ran with empty ignore-conditions.
   - package-ecosystem: npm
     directories:
       - /repos/foldkit
       - /repos/foldkit/repos/effect
+      - /repos/foldkit/repos/effect/packages/tools/utils
     schedule:
       interval: weekly
     open-pull-requests-limit: 0
