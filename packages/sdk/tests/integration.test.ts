@@ -382,6 +382,7 @@ it.live(
 
 const Admin = Resource.make(
   Authentication.make("fixture.admin", CurrentPrincipal, {
+    principal: (caller) => caller.subject,
     error: ProviderUnavailable,
   }),
   { scopes: ["notes:read", "notes:write"], required: "notes:read" }
@@ -389,6 +390,7 @@ const Admin = Resource.make(
 
 const Machine = Resource.make(
   Authentication.make("fixture.machine", CurrentPrincipal, {
+    principal: (caller) => caller.subject,
     error: ProviderUnavailable,
   }),
   { scopes: ["notes:machine"], required: "notes:machine" }

@@ -22,7 +22,7 @@ export class Unauthorized extends Data.TaggedError("Unauthorized")<{
 /**
  * The issuer could not be reached, so the credential could not be decided: a 503, not a
  * refusal. A resource's descriptor declares it,
- * `Authentication.make("notes.Login", CurrentPrincipal, { error: ProviderUnavailable })`.
+ * `Authentication.make("notes.Login", CurrentPrincipal, { principal: (caller) => caller.subject, error: ProviderUnavailable })`.
  * Its public response is the schema. Diagnostic causes are internal, non-enumerable fields.
  */
 export class ProviderUnavailable extends Schema.TaggedError<

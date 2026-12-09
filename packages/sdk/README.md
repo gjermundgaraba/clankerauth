@@ -8,7 +8,7 @@ Effect-native [clankerauth](https://github.com/gjermundgaraba/clankerauth) verif
 vp add @gjermundgaraba/clankerauth-sdk
 ```
 
-Effect is a peer: the application installs Effect 4.1, from 4.1.1, and the SDK shares that copy.
+Effect is a peer: the application installs Effect 4.2, from 4.2.0, and the SDK shares that copy.
 
 ```sh
 vp add effect
@@ -17,10 +17,8 @@ vp add effect
 The `/session` and `/effect-actions` entry points also need effect-actions, an optional peer. Install this range: the SDK's declarations are built against it, and under `skipLibCheck` they silently degrade to `any` with another.
 
 ```sh
-vp add @gjermundgaraba/effect-actions@^0.31.0
+vp add @gjermundgaraba/effect-actions@^0.42.0
 ```
-
-effect-actions 0.31 needs Effect 4.1.3 or a later 4.1 patch.
 
 ## Entry points
 
@@ -117,6 +115,7 @@ import * as Authentication from "@gjermundgaraba/effect-actions/Authentication";
 // descriptor declares the one answer that is the SDK's own, the 503, which every protected
 // endpoint of a binding naming it then declares, so a typed client decodes it.
 export const Login = Authentication.make("notes.Login", CurrentPrincipal, {
+  principal: (caller) => caller.subject,
   error: ProviderUnavailable,
 });
 
@@ -169,7 +168,7 @@ Serve this layer with Effect's `HttpRouter` and your Node server layer. If using
 
 A surface whose callers hold API keys and never run an OAuth flow, such as a second listener beside the one that publishes the resource, sets `discovery: false`: it authenticates the same way, publishes nothing, and its challenge is a plain `Bearer`. It is the same registered resource, so it takes the publishing listener's public URL, not its own address: a public machine listener beside a private admin one still passes the admin URL.
 
-Two listeners with different scopes, such as that admin and machine pair, are still one resource in the dashboard, with every scope of both. The process declares two descriptors and two resources over it, one per listener, each requiring its own scope and given the same `layer` options but `discovery`: `Resource.make(Authentication.make("notes.admin", CurrentPrincipal, { error: ProviderUnavailable }), { scopes: ["notes:read", "notes:write"], required: "notes:read" })` and one for `"notes.machine"`, each named by its own binding. Each is a service of its own, so each surface reads its own resource, in one layer graph or several. The descriptor's name is the identity: declaring one name twice declares the same resource twice.
+Two listeners with different scopes, such as that admin and machine pair, are still one resource in the dashboard, with every scope of both. The process declares two descriptors and two resources over it, one per listener, each requiring its own scope and given the same `layer` options but `discovery`: `Resource.make(Authentication.make("notes.admin", CurrentPrincipal, { principal: (caller) => caller.subject, error: ProviderUnavailable }), { scopes: ["notes:read", "notes:write"], required: "notes:read" })` and one for `"notes.machine"`, each named by its own binding. Each is a service of its own, so each surface reads its own resource, in one layer graph or several. The descriptor's name is the identity: declaring one name twice declares the same resource twice.
 
 A declared resource is a `Resource.Declared<"notes.Login">`, and what its `layer` builds a `Resource.Built`; its descriptor is a `Resource.Login<"notes.Login">`. `Declared` and `Login` take what the descriptor declares as an optional second parameter, `ProviderUnavailable` alone when left out. `Declared` and `Built` take the resource's scopes as an optional parameter, last, which `make` infers from `scopes`: an annotation that leaves it out accepts any scope string. The entry point also exports each type a resource's declarations mention under a flat name (`DeclaredResource`, `BuiltResource`, `ResourceService`, `ResourceDeclaration`, `ResourceOptions`, `Login`, `Admission`, `Refusal`, `Principal`, `Verifier`); `CurrentPrincipal` and its `Caller` are `/session`'s, where declarations name them. So a package that exports its descriptor, its resource or its implementations emits declarations without an annotation.
 

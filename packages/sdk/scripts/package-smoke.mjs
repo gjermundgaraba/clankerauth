@@ -333,11 +333,11 @@ import { CurrentPrincipal, Principal, Whoami, returnToParameter, signOutPath, si
 import type { Caller } from "@gjermundgaraba/clankerauth-sdk/session";
 import { ProviderUnavailable } from "@gjermundgaraba/clankerauth-sdk/errors";
 const Notes = Resource.make(
-  Authentication.make("notes.Login", CurrentPrincipal, { error: ProviderUnavailable }),
+  Authentication.make("notes.Login", CurrentPrincipal, { principal: (caller) => caller.subject, error: ProviderUnavailable }),
   { scopes: ["notes:read", "notes:write"], required: "notes:read" },
 );
 // @ts-expect-error A resource's descriptor declares the issuer being unreachable.
-void Resource.make(Authentication.make("notes.Undeclared", CurrentPrincipal), {
+void Resource.make(Authentication.make("notes.Undeclared", CurrentPrincipal, { principal: (caller) => caller.subject }), {
   scopes: ["notes:read"],
   required: "notes:read",
 });
@@ -400,7 +400,7 @@ import * as Authentication from "@gjermundgaraba/effect-actions/Authentication";
 import { Resource } from "@gjermundgaraba/clankerauth-sdk/effect-actions";
 import { ProviderUnavailable } from "@gjermundgaraba/clankerauth-sdk/errors";
 import { CurrentPrincipal } from "@gjermundgaraba/clankerauth-sdk/session";
-export const Login = Authentication.make("notes.Login", CurrentPrincipal, { error: ProviderUnavailable });
+export const Login = Authentication.make("notes.Login", CurrentPrincipal, { principal: (caller) => caller.subject, error: ProviderUnavailable });
 export const Notes = Resource.make(Login, { scopes: ["notes:read", "notes:write"], required: "notes:read" });
 `
   );
@@ -440,7 +440,7 @@ export const local = Notes.local("owner");
 import * as Authentication from "@gjermundgaraba/effect-actions/Authentication";
 import { ProviderUnavailable } from "@gjermundgaraba/clankerauth-sdk/errors";
 import { CurrentPrincipal } from "@gjermundgaraba/clankerauth-sdk/session";
-export const Login = Authentication.make("notes.Login", CurrentPrincipal, { error: ProviderUnavailable });
+export const Login = Authentication.make("notes.Login", CurrentPrincipal, { principal: (caller) => caller.subject, error: ProviderUnavailable });
 `
   );
   await emitDeclarations("declared-resource.ts", "declared-actions.ts");
@@ -460,6 +460,7 @@ export const Login = Authentication.make("notes.Login", CurrentPrincipal, { erro
 
   const Notes = Resource.make(
     login("notes.Login", CurrentPrincipal, {
+      principal: (caller) => caller.subject,
       error: errors.ProviderUnavailable,
     }),
     { scopes: ["notes:read"], required: "notes:read" }
