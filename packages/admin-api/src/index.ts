@@ -135,6 +135,7 @@ export interface Owner {
 export const ownerSession = (cookie: string) =>
   Authentication.make("clankerauth.OwnerSession", CurrentOwner, {
     security: HttpApiSecurity.apiKey({ in: "cookie", key: cookie }),
+    principal: (owner) => owner.userId,
     error: undecided,
   });
 
@@ -144,6 +145,7 @@ export const OwnerToken = Authentication.make(
   "clankerauth.OwnerToken",
   CurrentOwner,
   {
+    principal: (owner) => owner.userId,
     error: undecided,
   }
 );

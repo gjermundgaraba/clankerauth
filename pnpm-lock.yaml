@@ -183,17 +183,17 @@ catalogs:
       specifier: 0.5.0
       version: 0.5.0
     '@effect/platform-browser':
-      specifier: 4.1.3
-      version: 4.1.3
+      specifier: 4.2.1
+      version: 4.2.1
     '@effect/platform-node':
-      specifier: 4.1.3
-      version: 4.1.3
+      specifier: 4.2.1
+      version: 4.2.1
     '@effect/tsgo':
       specifier: 0.67.7
       version: 0.67.7
     '@effect/vitest':
-      specifier: 4.1.3
-      version: 4.1.3
+      specifier: 4.2.1
+      version: 4.2.1
     '@foldkit/oxlint-plugin':
       specifier: 0.15.4
       version: 0.15.4
@@ -207,8 +207,8 @@ catalogs:
       specifier: 0.8.0
       version: 0.8.0
     '@gjermundgaraba/effect-actions':
-      specifier: 0.31.0
-      version: 0.31.0
+      specifier: 0.42.0
+      version: 0.42.0
     '@modelcontextprotocol/client':
       specifier: 2.4.0
       version: 2.4.0
@@ -228,8 +228,8 @@ catalogs:
       specifier: 1.4.5
       version: 1.4.5
     effect:
-      specifier: 4.1.3
-      version: 4.1.3
+      specifier: 4.2.1
+      version: 4.2.1
     foldkit:
       specifier: 0.170.0
       version: 0.170.0
@@ -281,7 +281,7 @@ importers:
         version: 0.67.7
       '@foldkit/oxlint-plugin':
         specifier: 'catalog:'
-        version: 0.15.4(effect@4.1.3)
+        version: 0.15.4(effect@4.2.1)
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.6
@@ -302,16 +302,16 @@ importers:
     dependencies:
       '@effect/platform-node':
         specifier: 'catalog:'
-        version: 4.1.3(effect@4.1.3)(redis@6.2.1(@opentelemetry/api@1.10.0))
+        version: 4.2.1(effect@4.2.1)(redis@6.2.1(@opentelemetry/api@1.10.0))
       '@gjermundgaraba/clankerauth-sdk':
         specifier: workspace:*
         version: link:../../packages/sdk
       '@gjermundgaraba/effect-actions':
         specifier: 'catalog:'
-        version: 0.31.0(effect@4.1.3)
+        version: 0.42.0(effect@4.2.1)
       effect:
         specifier: 'catalog:'
-        version: 4.1.3
+        version: 4.2.1
     devDependencies:
       '@gjermundgaraba/clankerauth-admin-api':
         specifier: workspace:*
@@ -354,7 +354,7 @@ importers:
         version: link:../web
       '@effect/platform-node':
         specifier: 'catalog:'
-        version: 4.1.3(effect@4.1.3)(redis@6.2.1(@opentelemetry/api@1.10.0))
+        version: 4.2.1(effect@4.2.1)(redis@6.2.1(@opentelemetry/api@1.10.0))
       '@gjermundgaraba/clankerauth-admin-api':
         specifier: workspace:*
         version: link:../../packages/admin-api
@@ -363,7 +363,7 @@ importers:
         version: link:../../packages/sdk
       '@gjermundgaraba/effect-actions':
         specifier: 'catalog:'
-        version: 0.31.0(effect@4.1.3)
+        version: 0.42.0(effect@4.2.1)
       better-auth:
         specifier: 'catalog:'
         version: 1.7.19(@opentelemetry/api@1.10.0)(vitest@5.1.0)
@@ -372,7 +372,7 @@ importers:
         version: 1.4.5(zod@4.6.7)
       effect:
         specifier: 'catalog:'
-        version: 4.1.3
+        version: 4.2.1
       jose:
         specifier: 'catalog:'
         version: 6.2.17
@@ -382,7 +382,7 @@ importers:
     devDependencies:
       '@effect/vitest':
         specifier: 'catalog:'
-        version: 4.1.3(effect@4.1.3)(vitest@5.1.0)
+        version: 4.2.1(effect@4.2.1)(vitest@5.1.0)
       '@modelcontextprotocol/client':
         specifier: 'catalog:'
         version: 2.4.0
@@ -412,13 +412,13 @@ importers:
         version: 1.7.19(@better-auth/core@1.7.19(@better-auth/utils@0.5.1)(@better-fetch/fetch@1.3.3)(@opentelemetry/api@1.10.0)(better-call@1.4.5(zod@4.6.7))(jose@6.2.17)(kysely@0.29.8)(nanostores@1.5.3))(@better-auth/utils@0.5.1)(@better-fetch/fetch@1.3.3)(better-auth@1.7.19(@opentelemetry/api@1.10.0)(vitest@5.1.0))(better-call@1.4.5(zod@4.6.7))
       '@effect/platform-browser':
         specifier: 'catalog:'
-        version: 4.1.3(effect@4.1.3)
+        version: 4.2.1(effect@4.2.1)
       '@foldkit/ui':
         specifier: 'catalog:'
-        version: 0.170.0(effect@4.1.3)(foldkit@0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3))
+        version: 0.170.0(effect@4.2.1)(foldkit@0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1))
       '@foldkit/vite-plugin':
         specifier: 'catalog:'
-        version: 0.29.0(@voidzero-dev/vite-plus-core@1.5.1(@types/node@26.6.6)(typescript@7.0.2)(yaml@2.9.1))(effect@4.1.3)(foldkit@0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3))(redis@6.2.1(@opentelemetry/api@1.10.0))
+        version: 0.29.0(@voidzero-dev/vite-plus-core@1.5.1(@types/node@26.6.6)(typescript@7.0.2)(yaml@2.9.1))(effect@4.2.1)(foldkit@0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1))(redis@6.2.1(@opentelemetry/api@1.10.0))
       '@gjermundgaraba/clankerauth-admin-api':
         specifier: workspace:*
         version: link:../../packages/admin-api
@@ -427,19 +427,19 @@ importers:
         version: link:../../packages/sdk
       '@gjermundgaraba/components':
         specifier: 'catalog:'
-        version: 0.8.0(@effect/platform-browser@4.1.3(effect@4.1.3))(@foldkit/ui@0.170.0(effect@4.1.3)(foldkit@0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3)))(effect@4.1.3)(foldkit@0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3))
+        version: 0.8.0(@effect/platform-browser@4.2.1(effect@4.2.1))(@foldkit/ui@0.170.0(effect@4.2.1)(foldkit@0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1)))(effect@4.2.1)(foldkit@0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1))
       '@gjermundgaraba/effect-actions':
         specifier: 'catalog:'
-        version: 0.31.0(effect@4.1.3)
+        version: 0.42.0(effect@4.2.1)
       better-auth:
         specifier: 'catalog:'
         version: 1.7.19(@opentelemetry/api@1.10.0)(vitest@5.1.0)
       effect:
         specifier: 'catalog:'
-        version: 4.1.3
+        version: 4.2.1
       foldkit:
         specifier: 'catalog:'
-        version: 0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3)
+        version: 0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1)
       happy-dom:
         specifier: 'catalog:'
         version: 21.0.4
@@ -460,10 +460,10 @@ importers:
     devDependencies:
       '@gjermundgaraba/effect-actions':
         specifier: 'catalog:'
-        version: 0.31.0(effect@4.1.3)
+        version: 0.42.0(effect@4.2.1)
       effect:
         specifier: 'catalog:'
-        version: 4.1.3
+        version: 4.2.1
       typescript:
         specifier: 'catalog:'
         version: 7.0.2
@@ -478,7 +478,7 @@ importers:
         version: link:../../apps/web
       '@effect/platform-node':
         specifier: 'catalog:'
-        version: 4.1.3(effect@4.1.3)(redis@6.2.1(@opentelemetry/api@1.10.0))
+        version: 4.2.1(effect@4.2.1)(redis@6.2.1(@opentelemetry/api@1.10.0))
       '@gjermundgaraba/clankerauth-admin-api':
         specifier: workspace:*
         version: link:../admin-api
@@ -490,7 +490,7 @@ importers:
         version: 1.10.0
       effect:
         specifier: 'catalog:'
-        version: 4.1.3
+        version: 4.2.1
       jose:
         specifier: 'catalog:'
         version: 6.2.17
@@ -515,10 +515,10 @@ importers:
     devDependencies:
       '@effect/vitest':
         specifier: 'catalog:'
-        version: 4.1.3(effect@4.1.3)(vitest@5.1.0)
+        version: 4.2.1(effect@4.2.1)(vitest@5.1.0)
       '@gjermundgaraba/effect-actions':
         specifier: 'catalog:'
-        version: 0.31.0(effect@4.1.3)
+        version: 0.42.0(effect@4.2.1)
       '@modelcontextprotocol/client':
         specifier: 'catalog:'
         version: 2.4.0
@@ -530,7 +530,7 @@ importers:
         version: 4.1.4
       effect:
         specifier: 'catalog:'
-        version: 4.1.3
+        version: 4.2.1
       typescript:
         specifier: 'catalog:'
         version: 7.0.2
@@ -727,10 +727,10 @@ packages:
   '@codemirror/view@6.43.15':
     resolution: {integrity: sha512-HHsfpqFeHyXLs983pSRe38Xajs0vFWZQ2BuX0m7Ki8w3jZ5iD8cuR3lBz2/5/X53Dhf32SBHKh6rtSTB6tKeGw==}
 
-  '@effect/platform-browser@4.1.3':
-    resolution: {integrity: sha512-y2ppxixD2ngd1cMW5bs8KMinz3TTBX6P6n4yTiF3Hap/QHBysIPwbWHBM35Cf+2CS8SyMnLtEyDqnXBgEJ5xCg==}
+  '@effect/platform-browser@4.2.1':
+    resolution: {integrity: sha512-fb/98o5bprBBYPA1QmsQs8Ce4r/A0Atlz7p7Z2LqtJ8ZRqAMicGQWzgXOuV6y8Rt9hP8pE1NNanHbYhzBNRRbw==}
     peerDependencies:
-      effect: ^4.1.3
+      effect: ^4.2.1
 
   '@effect/platform-node-shared@4.1.3':
     resolution: {integrity: sha512-zcFjbgWuT66NJHi6cCx8/BywQ/pR8I3wSd4GsNolMjwlvMRDELUodTxEPOhwt+sAVekueFPf1lyCS2I05Svnfw==}
@@ -738,11 +738,24 @@ packages:
     peerDependencies:
       effect: ^4.1.3
 
+  '@effect/platform-node-shared@4.2.1':
+    resolution: {integrity: sha512-c2dtjIuXQZ9O5NfizsFnV5ecIDGx/AekcS8dMXT1WVAf+hreBypVyYnpWYjkKqCxaJUqBfFkByJWsm8yruzsMQ==}
+    engines: {node: '>=22.19.0'}
+    peerDependencies:
+      effect: ^4.2.1
+
   '@effect/platform-node@4.1.3':
     resolution: {integrity: sha512-1hT2k2piMmqU3aHnJgVH4zhgmGVCgB1sUw63Pry8/U5QQvehr0ohp9DokSjWXM5MpafQbFv6n+4sEF4I44e+5A==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
       effect: ^4.1.3
+      redis: '>=5.1.0 <7.0.0'
+
+  '@effect/platform-node@4.2.1':
+    resolution: {integrity: sha512-CnhbuIoM8oxEzgsRznv7cCyaQtN8XBMoDuUtd7z/V759GlJOBZccu6L84Su5LQb+i1ywoZQ+K2laF8ZX9v7rHQ==}
+    engines: {node: '>=22.19.0'}
+    peerDependencies:
+      effect: ^4.2.1
       redis: '>=5.1.0 <7.0.0'
 
   '@effect/tsgo-darwin-arm64@0.67.7':
@@ -784,10 +797,10 @@ packages:
     resolution: {integrity: sha512-1OPkF+7L11BGGonHsgVgfplCqEq0AkoXWcr55hfs4KomhTdRhfSAzuHbRXWoloobVRNF3i7ZgABHm6xeJ5H9Tg==}
     hasBin: true
 
-  '@effect/vitest@4.1.3':
-    resolution: {integrity: sha512-HgwaaL0BqPX1/tXWQxa1+AfWjcWdJs/+sgxkOTXVDOJuqYpgqDkvZfVdwh1CJ9iNAS7Xx370ranRcNC4X+3v+A==}
+  '@effect/vitest@4.2.1':
+    resolution: {integrity: sha512-7F/u/v1xbegPssiyTjGUzpFe2U0V/+jJ4I0KgPPjdc4HNHb35fDPJBWd57Ok8GdT2EDF9n8DIa6EHMcFCCFQfg==}
     peerDependencies:
-      effect: ^4.1.3
+      effect: ^4.2.1
       vitest: 5.1.0
 
   '@floating-ui/core@1.8.0':
@@ -829,11 +842,11 @@ packages:
   '@gjermundgaraba/design-tokens@0.8.0':
     resolution: {integrity: sha512-uuD5HWKuA1wgB9nY/n/c30UbBZICuOZZr2835ZouB4G6k7ujXib/qZ1g+OyD3g8KSonHc1MtD87k+H6/9IJlxA==}
 
-  '@gjermundgaraba/effect-actions@0.31.0':
-    resolution: {integrity: sha512-3aOILY3L1tdy1DP3GGAOSuCkNFz6rgIArg3q1FNvASi3Wszp/4s95mLXIirfN8I34ZiHwO1CuQXRKYCvqA22+A==}
-    engines: {node: '>=26.13.0'}
+  '@gjermundgaraba/effect-actions@0.42.0':
+    resolution: {integrity: sha512-wEseIeNhavaVRuIcenakZGZGdXVRvr1P+6xsHwY7Qb05Ohyl74M2hL5tioQ93yXYFghQc90PGnb1xXNCn7bbEQ==}
+    engines: {node: '>=26.13.1'}
     peerDependencies:
-      effect: ~4.1.3
+      effect: ~4.2.0
 
   '@gjermundgaraba/fonts@0.8.0':
     resolution: {integrity: sha512-nDjIfEWjCnkSrmD/sFynEyPdu2Or9iWnPkoOAmIN42LROmThKKlG6xb03bxrYzT1k24HRG9DzVh1wS9jrgRHPQ==}
@@ -1803,8 +1816,8 @@ packages:
     peerDependencies:
       effect: ^4.0.0
 
-  effect@4.1.3:
-    resolution: {integrity: sha512-QWNEu35groH/78Ejq01lZGt8U0sF1P4nrhbcAZz5WffcS27bUUK9C/db+xWWUwNYUvFD5SrSLE0mFGtwyP0PCQ==}
+  effect@4.2.1:
+    resolution: {integrity: sha512-8iAVVp7ERkoZ/UnvdLryTMv84qJZTdcBHDJgKuPWsfZNrIvcE+otuWtFeEXvobvCmJqoJ++V18Va7ZjNbF2+xw==}
 
   empathic@2.1.0:
     resolution: {integrity: sha512-AnfC1ATldl49/cvZdLPDjBfrRNwbDO05aibiOtzQu3qtlbJtomNLhF30HEtn/7iBz50dlMECqATo3fG0LrdEgw==}
@@ -2355,6 +2368,10 @@ packages:
     resolution: {integrity: sha512-8Mx+uNKKER2bA4AdtedkqRbwUCIJFr2nJckXRe5yrDqzePqwLP7VNcctN8/XdmDSbF7mS+jJKIszlL+vbam1VA==}
     engines: {node: '>=22.19.0'}
 
+  undici@8.14.1:
+    resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
+    engines: {node: '>=22.19.0'}
+
   unicorn-magic@0.3.0:
     resolution: {integrity: sha512-+QBBXBCvifc56fsbuxZQ6Sic3wqqc3WWaqxs58gvJrcOuN83HGTCwz3oS5phzU9LthRNE9VrJCFCLUgHeeFnfA==}
     engines: {node: '>=18'}
@@ -2474,6 +2491,18 @@ packages:
       utf-8-validate:
         optional: true
 
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
+    engines: {node: '>=10.0.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: '>=5.0.2'
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
+
   yaml@2.9.1:
     resolution: {integrity: sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==}
     engines: {node: '>= 14.6'}
@@ -2486,10 +2515,12 @@ packages:
   yuku-core@0.19.0:
     resolution: {integrity: sha512-kYK9e1XdfirNhkipzW0wmMcSWcVF/CWnuugodfVYRCUwvoBefweL9HzB96OiKEhsx78V5WbUxbJqlizMX869Qg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-parser@0.19.0:
     resolution: {integrity: sha512-XrBh9ZiQK5mJVRxZBAvD6LwRyAYrK3MFtH3+onyuxFL5hFD44EC3QOmIC1FjTj6H2MMwq46/NAI+NZxLZPZgxg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   zod@4.6.7:
     resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
@@ -2705,25 +2736,44 @@ snapshots:
       style-mod: 4.1.4
       w3c-keyname: 2.2.8
 
-  '@effect/platform-browser@4.1.3(effect@4.1.3)':
+  '@effect/platform-browser@4.2.1(effect@4.2.1)':
     dependencies:
-      effect: 4.1.3
+      effect: 4.2.1
 
-  '@effect/platform-node-shared@4.1.3(effect@4.1.3)':
+  '@effect/platform-node-shared@4.1.3(effect@4.2.1)':
     dependencies:
       '@types/ws': 8.18.2
-      effect: 4.1.3
+      effect: 4.2.1
       ws: 8.22.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform-node@4.1.3(effect@4.1.3)(redis@6.2.1(@opentelemetry/api@1.10.0))':
+  '@effect/platform-node-shared@4.2.1(effect@4.2.1)':
     dependencies:
-      '@effect/platform-node-shared': 4.1.3(effect@4.1.3)
-      effect: 4.1.3
+      '@types/ws': 8.18.2
+      effect: 4.2.1
+      ws: 8.23.1
+    transitivePeerDependencies:
+      - bufferutil
+      - utf-8-validate
+
+  '@effect/platform-node@4.1.3(effect@4.2.1)(redis@6.2.1(@opentelemetry/api@1.10.0))':
+    dependencies:
+      '@effect/platform-node-shared': 4.1.3(effect@4.2.1)
+      effect: 4.2.1
       redis: 6.2.1(@opentelemetry/api@1.10.0)
       undici: 8.12.4
+    transitivePeerDependencies:
+      - bufferutil
+      - utf-8-validate
+
+  '@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.2.1(@opentelemetry/api@1.10.0))':
+    dependencies:
+      '@effect/platform-node-shared': 4.2.1(effect@4.2.1)
+      effect: 4.2.1
+      redis: 6.2.1(@opentelemetry/api@1.10.0)
+      undici: 8.14.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -2759,9 +2809,9 @@ snapshots:
       '@effect/tsgo-win32-arm64': 0.67.7
       '@effect/tsgo-win32-x64': 0.67.7
 
-  '@effect/vitest@4.1.3(effect@4.1.3)(vitest@5.1.0)':
+  '@effect/vitest@4.2.1(effect@4.2.1)(vitest@5.1.0)':
     dependencies:
-      effect: 4.1.3
+      effect: 4.2.1
       vitest: 5.1.0(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/browser-preview@5.1.0)(@vitest/ui@5.1.0)(@voidzero-dev/vite-plus-core@1.5.1(@types/node@26.6.6)(typescript@7.0.2)(yaml@2.9.1))(happy-dom@21.0.4)
 
   '@floating-ui/core@1.8.0':
@@ -2775,24 +2825,24 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@foldkit/oxlint-plugin@0.15.4(effect@4.1.3)':
+  '@foldkit/oxlint-plugin@0.15.4(effect@4.2.1)':
     dependencies:
-      effect-oxlint: 0.4.0(effect@4.1.3)
+      effect-oxlint: 0.4.0(effect@4.2.1)
     transitivePeerDependencies:
       - effect
 
-  '@foldkit/ui@0.170.0(effect@4.1.3)(foldkit@0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3))':
+  '@foldkit/ui@0.170.0(effect@4.2.1)(foldkit@0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1))':
     dependencies:
       '@floating-ui/dom': 1.8.0
-      effect: 4.1.3
-      foldkit: 0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3)
+      effect: 4.2.1
+      foldkit: 0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1)
 
-  '@foldkit/vite-plugin@0.29.0(@voidzero-dev/vite-plus-core@1.5.1(@types/node@26.6.6)(typescript@7.0.2)(yaml@2.9.1))(effect@4.1.3)(foldkit@0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3))(redis@6.2.1(@opentelemetry/api@1.10.0))':
+  '@foldkit/vite-plugin@0.29.0(@voidzero-dev/vite-plus-core@1.5.1(@types/node@26.6.6)(typescript@7.0.2)(yaml@2.9.1))(effect@4.2.1)(foldkit@0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1))(redis@6.2.1(@opentelemetry/api@1.10.0))':
     dependencies:
-      '@effect/platform-node': 4.1.3(effect@4.1.3)(redis@6.2.1(@opentelemetry/api@1.10.0))
-      '@effect/platform-node-shared': 4.1.3(effect@4.1.3)
-      effect: 4.1.3
-      foldkit: 0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3)
+      '@effect/platform-node': 4.1.3(effect@4.2.1)(redis@6.2.1(@opentelemetry/api@1.10.0))
+      '@effect/platform-node-shared': 4.1.3(effect@4.2.1)
+      effect: 4.2.1
+      foldkit: 0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1)
       magic-string: 1.4.3
       vite: '@voidzero-dev/vite-plus-core@1.5.1(@types/node@26.6.6)(typescript@7.0.2)(yaml@2.9.1)'
       vitefu: 1.1.3(@voidzero-dev/vite-plus-core@1.5.1(@types/node@26.6.6)(typescript@7.0.2)(yaml@2.9.1))
@@ -2802,7 +2852,7 @@ snapshots:
       - redis
       - utf-8-validate
 
-  '@gjermundgaraba/components@0.8.0(@effect/platform-browser@4.1.3(effect@4.1.3))(@foldkit/ui@0.170.0(effect@4.1.3)(foldkit@0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3)))(effect@4.1.3)(foldkit@0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3))':
+  '@gjermundgaraba/components@0.8.0(@effect/platform-browser@4.2.1(effect@4.2.1))(@foldkit/ui@0.170.0(effect@4.2.1)(foldkit@0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1)))(effect@4.2.1)(foldkit@0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1))':
     dependencies:
       '@codemirror/commands': 6.11.1
       '@codemirror/lang-markdown': 6.5.2
@@ -2810,29 +2860,29 @@ snapshots:
       '@codemirror/merge': 6.12.3
       '@codemirror/state': 6.7.6
       '@codemirror/view': 6.43.15
-      '@effect/platform-browser': 4.1.3(effect@4.1.3)
-      '@foldkit/ui': 0.170.0(effect@4.1.3)(foldkit@0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3))
+      '@effect/platform-browser': 4.2.1(effect@4.2.1)
+      '@foldkit/ui': 0.170.0(effect@4.2.1)(foldkit@0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1))
       '@gjermundgaraba/design-tokens': 0.8.0
       '@gjermundgaraba/fonts': 0.8.0
-      '@gjermundgaraba/icons': 0.8.0(effect@4.1.3)(foldkit@0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3))
+      '@gjermundgaraba/icons': 0.8.0(effect@4.2.1)(foldkit@0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1))
       '@lezer/common': 1.5.5
       '@lezer/markdown': 1.8.1
       diff: 9.0.0
-      effect: 4.1.3
-      foldkit: 0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3)
+      effect: 4.2.1
+      foldkit: 0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1)
 
   '@gjermundgaraba/design-tokens@0.8.0': {}
 
-  '@gjermundgaraba/effect-actions@0.31.0(effect@4.1.3)':
+  '@gjermundgaraba/effect-actions@0.42.0(effect@4.2.1)':
     dependencies:
-      effect: 4.1.3
+      effect: 4.2.1
 
   '@gjermundgaraba/fonts@0.8.0': {}
 
-  '@gjermundgaraba/icons@0.8.0(effect@4.1.3)(foldkit@0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3))':
+  '@gjermundgaraba/icons@0.8.0(effect@4.2.1)(foldkit@0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1))':
     dependencies:
-      effect: 4.1.3
-      foldkit: 0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3)
+      effect: 4.2.1
+      foldkit: 0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1)
 
   '@jridgewell/resolve-uri@3.1.2': {}
 
@@ -3435,12 +3485,12 @@ snapshots:
 
   dom-accessibility-api@0.5.16: {}
 
-  effect-oxlint@0.4.0(effect@4.1.3):
+  effect-oxlint@0.4.0(effect@4.2.1):
     dependencies:
       '@oxlint/plugins': 1.89.0
-      effect: 4.1.3
+      effect: 4.2.1
 
-  effect@4.1.3: {}
+  effect@4.2.1: {}
 
   empathic@2.1.0: {}
 
@@ -3523,10 +3573,10 @@ snapshots:
 
   flatted@3.4.4: {}
 
-  foldkit@0.170.0(@effect/platform-browser@4.1.3(effect@4.1.3))(effect@4.1.3):
+  foldkit@0.170.0(@effect/platform-browser@4.2.1(effect@4.2.1))(effect@4.2.1):
     dependencies:
-      '@effect/platform-browser': 4.1.3(effect@4.1.3)
-      effect: 4.1.3
+      '@effect/platform-browser': 4.2.1(effect@4.2.1)
+      effect: 4.2.1
       parse5: 8.0.1
 
   fsevents@2.3.3:
@@ -3962,6 +4012,8 @@ snapshots:
 
   undici@8.12.4: {}
 
+  undici@8.14.1: {}
+
   unicorn-magic@0.3.0: {}
 
   vite-plus@1.5.1(@opentelemetry/api@1.10.0)(@types/node@26.6.6)(@vitest/ui@5.1.0)(happy-dom@21.0.4)(playwright@1.65.0)(typescript@7.0.2)(yaml@2.9.1):
@@ -4075,6 +4127,8 @@ snapshots:
   ws@8.22.0: {}
 
   ws@8.22.1: {}
+
+  ws@8.23.1: {}
 
   yaml@2.9.1: {}
 

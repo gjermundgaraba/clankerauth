@@ -264,7 +264,7 @@ type Unavailable = readonly [typeof ProviderUnavailable];
 /**
  * A descriptor of `CurrentPrincipal` by bearer token, declaring `ProviderUnavailable`, as a
  * binding and an MCP endpoint name it, beside the contracts:
- * `Authentication.make("notes.Login", CurrentPrincipal, { error: ProviderUnavailable })`.
+ * `Authentication.make("notes.Login", CurrentPrincipal, { principal: (caller) => caller.subject, error: ProviderUnavailable })`.
  * `E` is what it declares, that one error unless it declares more.
  */
 export type Login<

@@ -418,13 +418,16 @@ describe("the types", () => {
 
     Resource.make(
       // @ts-expect-error -- `error: ProviderUnavailable` is missing from the descriptor.
-      Authentication.make("notes.Undeclared", CurrentPrincipal),
+      Authentication.make("notes.Undeclared", CurrentPrincipal, {
+        principal: (caller) => caller.subject,
+      }),
       declaration
     );
 
     Resource.make(
       // @ts-expect-error -- declaring another error instead does not declare it.
       Authentication.make("notes.Other", CurrentPrincipal, {
+        principal: (caller) => caller.subject,
         error: Throttled,
       }),
       declaration
@@ -435,6 +438,7 @@ describe("the types", () => {
     Resource.make(
       // @ts-expect-error -- declaring it on one branch only does not declare it.
       Authentication.make("notes.Optional", CurrentPrincipal, {
+        principal: (caller) => caller.subject,
         error: declares ? ProviderUnavailable : undefined,
       }),
       declaration
@@ -442,6 +446,7 @@ describe("the types", () => {
 
     Resource.make(
       Authentication.make("notes.Union", CurrentPrincipal, {
+        principal: (caller) => caller.subject,
         error: Schema.Union([ProviderUnavailable, Throttled]),
       }),
       declaration
@@ -449,6 +454,7 @@ describe("the types", () => {
 
     const Declaring = Resource.make(
       Authentication.make("notes.Declaring", CurrentPrincipal, {
+        principal: (caller) => caller.subject,
         error: [Throttled, ProviderUnavailable],
       }),
       declaration

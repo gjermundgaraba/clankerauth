@@ -19,7 +19,7 @@ export interface Caller extends Omit<Verified, "actor"> {
 /**
  * The caller: what a protected contract states, `caller: CurrentPrincipal`, and what an
  * authentication descriptor proves,
- * `Authentication.make("notes.Login", CurrentPrincipal, { error: ProviderUnavailable })`.
+ * `Authentication.make("notes.Login", CurrentPrincipal, { principal: (caller) => caller.subject, error: ProviderUnavailable })`.
  * Remotely, the resource's provider gives it per request, from the verified credential; on
  * a trusted local surface, the host gives it the process, `Notes.local(subject)`.
  */

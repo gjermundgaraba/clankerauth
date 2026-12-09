@@ -21,6 +21,7 @@ export const withHttp = <A, E>(
 ) => effect.pipe(Effect.provide(FetchHttpClient.layer));
 
 export const Login = Authentication.make("notes.Login", CurrentPrincipal, {
+  principal: (caller) => caller.subject,
   error: ProviderUnavailable,
 });
 
